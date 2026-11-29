@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Waypoint Paste",
+  "namespace": "bytex.waypointpaste",
+  "version": "1.0.1",
+  "contributors": [
+    {
+      "name": "Bytex"
+    }
+  ],
+  "description": "Press a hotkey to whisper a waypoint chat link to yourself.",
+  "dependencies": {
+    "bh.blishhud": "^1.3.0"
+  },
+  "url": "https://github.com/mfdavies7/BlishHud-Modules",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/bytex.waypointpaste_v1.0.1/bytex.waypointpaste-1.0.1.bhm",
+  "hash": "27E3F13D9F4F677CF787B9A79C2A91791DF8D5D374BA62F23EE6EAC02AF1F25E"
+}
