@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "BhudLens",
+  "namespace": "obiwancantobi.bhudlens",
+  "version": "0.1.0",
+  "contributors": [
+    {
+      "name": "Obi Wan Cantobi",
+      "url": "https://github.com/Obi-Wan-Cantobi"
+    }
+  ],
+  "description": "Renders Blish HUD directly inside Guild Wars 2 through a Nexus or ArcDps addon, with optional gw2-good-render support for drawing markers and trails behind the game's UI.",
+  "dependencies": {
+    "bh.blishhud": "^1.2.0"
+  },
+  "url": "",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/obiwancantobi.bhudlens_v0.1.0/obiwancantobi.bhudlens-0.1.0.bhm",
+  "hash": "931015AD6DABA8F0E6E2C319F85BCA44F58166A968F62710A800420DB3EC8969"
+}
