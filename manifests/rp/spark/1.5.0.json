@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Simple Profile And Roleplay Kit",
+  "namespace": "rp.spark",
+  "version": "1.5.0",
+  "contributors": [
+    {
+      "name": "Taw / Bat.8570"
+    }
+  ],
+  "description": "SPARK is an RP module that allows you to create character profiles for roleplaying, advertise your profiles and RP status to others, roll dice, and view other player's RP profiles.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/at-bat/Blish-HUD-SPARK",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/rp.spark_v1.5.0/rp.spark-1.5.0.bhm",
+  "hash": "1F61F5542F9576BE0CFBB1EA4C84B791A722319E904DEFAC8E2CCB60BBD4B8C3"
+}
