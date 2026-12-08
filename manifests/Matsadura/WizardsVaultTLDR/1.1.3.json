@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "Wizard's Vault TLDR",
+  "namespace": "Matsadura.WizardsVaultTLDR",
+  "version": "1.1.3",
+  "contributors": [
+    {
+      "name": "Matsadura",
+      "url": "https://github.com/Matsadura"
+    }
+  ],
+  "description": "Shows your Wizard's Vault daily, weekly and special objectives with live progress, plus fast-completion tips and copyable waypoint links from the Guild Wars 2 Wiki.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/Matsadura/WizardsVaultTLDR",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/matsadura.wizardsvaulttldr_v1.1.3/Matsadura.WizardsVaultTLDR-1.1.3.bhm",
+  "hash": "C9CBA7BCE04EC9241B8EE6817743A47EA90D4CE46DD1B465E79B5A84DA9788B0"
+}
