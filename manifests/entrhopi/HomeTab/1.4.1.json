@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "Home Tab",
+  "namespace": "entrhopi.HomeTab",
+  "version": "1.4.1",
+  "contributors": [
+    {
+      "name": "entrhopi",
+      "username": "entrhopi.3067"
+    }
+  ],
+  "description": "Blish HUD Home Tab with configurable info blocks, GW2 news, game update notes, module news, and Wizard's Vault dailies. Choose which block appears in each quadrant from the module settings. Wizard's Vault dailies require a character to be logged in so Blish HUD can provide an API token.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.2"
+  },
+  "url": "https://github.com/entrhopi/Blish-HUD-Home-Tab",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/entrhopi.hometab_v1.4.1/entrhopi.HomeTab-1.4.1.bhm",
+  "hash": "9B864BC6C67D3F72AD5B6A8D6C2F65C9B1F7BE9EEA589B68EFF636B3D5368B7F"
+}
