@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Legendary Legend of Legendary Armors",
+  "namespace": "arkhett.obsidiantracker",
+  "version": "0.3.0",
+  "contributors": [
+    {
+      "name": "Arkhett"
+    }
+  ],
+  "description": "Tracks your path to a legendary armor set (Obsidian, Perfected Envoy, Ardent Glorious, Triumphant Hero's): dailies, timegates, materials, pieces and guides.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/Arkhett/LLLA-Legendary-Legend-of-Legendary-Armors",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/arkhett.obsidiantracker_v0.3.0/arkhett.obsidiantracker-0.3.0.bhm",
+  "hash": "7BD56FBCB7356A434B991C365D10D9BEF23ECFD863159B00FC6CC958D785D2A9"
+}
