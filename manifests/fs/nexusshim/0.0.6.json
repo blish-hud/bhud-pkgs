@@ -1,0 +1,20 @@
+{
+  "manifest_version": "1",
+  "name": "Nexus Shim",
+  "namespace": "fs.nexusshim",
+  "version": "0.0.6",
+  "contributors": [
+    {
+      "name": "Freesnow",
+      "username": "freesnow.7251",
+      "url": "https://github.com/dlamkins"
+    }
+  ],
+  "description": "Provides basic integration with Nexus.",
+  "dependencies": {
+    "bh.blishhud": ">=1.0.0"
+  },
+  "url": "https://github.com/dlamkins/NexusShim",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/fs.nexusshim_v0.0.6/fs.nexusshim-0.0.6.bhm",
+  "hash": "92BA74A40A4788CE3EE05EBAF5C57AFD3EC6C5BA6B2A9260460D413D0F86930B"
+}
