@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Tyria Search",
+  "namespace": "bytex.tyriasearch",
+  "version": "1.0.2",
+  "contributors": [
+    {
+      "name": "Bytex"
+    }
+  ],
+  "description": "Search waypoints, points of interest, hearts, NPCs, events, items, skills and traits, then copy, paste or whisper their chat links or mark them on the map.",
+  "dependencies": {
+    "bh.blishhud": "^1.3.0"
+  },
+  "url": "https://github.com/bytex222/BlishHud-Modules",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/bytex.tyriasearch_v1.0.2/bytex.tyriasearch-1.0.2.bhm",
+  "hash": "71B7FFD2232011214CC1FD0E8A4ACBC4B0A611F814A225D4E5196CD9A80A40A3"
+}
