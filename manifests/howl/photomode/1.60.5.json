@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "Photo Mode",
+  "namespace": "howl.photomode",
+  "version": "1.60.5",
+  "contributors": [
+    {
+      "name": "Howl.5796",
+      "username": "Howl.5796"
+    }
+  ],
+  "description": "Photo mode for Guild Wars 2 with adjustable framing, screenshots, filters and an emote selector. Created for my wife Mizutsune.8570, who can't live without showing her beauty to the world.",
+  "dependencies": {
+    "bh.blishhud": "^1.0.0"
+  },
+  "url": "https://github.com/HowlJenkins95/PhotoMode",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/howl.photomode_v1.60.5/howl.photomode-1.60.5.bhm",
+  "hash": "6568E4B89252D7D2F39D08E69D35CE3C8D08A59116FCB45928BDF69287BC3729"
+}
