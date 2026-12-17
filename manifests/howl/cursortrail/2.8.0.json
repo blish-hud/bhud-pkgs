@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "Cursor Trail",
+  "namespace": "howl.cursortrail",
+  "version": "2.8.0",
+  "contributors": [
+    {
+      "name": "Howl.5796",
+      "username": "Howl.5796"
+    }
+  ],
+  "description": "Never lose your cursor again. Adds a configurable particle trail (design, colour, thickness, length, opacity and cursor ornament) and a visual alert when you shake the mouse. Open the settings window from its icon at the top left. Languages: English, Spanish, German and French.",
+  "dependencies": {
+    "bh.blishhud": "^1.0.0"
+  },
+  "url": "",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/howl.cursortrail_v2.8.0/howl.cursortrail-2.8.0.bhm",
+  "hash": "10394BD689D58F187D5D913DE6327A08A79DB006670B30346D88FA12F3924A09"
+}
