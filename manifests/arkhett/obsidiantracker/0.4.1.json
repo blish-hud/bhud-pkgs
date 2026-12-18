@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Legendary Legend of Legendary Armors",
+  "namespace": "arkhett.obsidiantracker",
+  "version": "0.4.1",
+  "contributors": [
+    {
+      "name": "Arkhett"
+    }
+  ],
+  "description": "Aims to gather all the information to farm any legendary armor. Tracks materials, pieces, events, achievements, guides etc... The all in one companion to legendary armor!",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/Arkhett/LLLA-Legendary-Legend-of-Legendary-Armors",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/arkhett.obsidiantracker_v0.4.1/arkhett.obsidiantracker-0.4.1.bhm",
+  "hash": "27EBBAD8A957E95D37CDD2EB22EB87866207C4606ED23D5993486834D9F7A0F7"
+}
