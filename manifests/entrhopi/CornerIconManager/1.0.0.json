@@ -1,0 +1,24 @@
+{
+  "manifest_version": "1",
+  "name": "Cornericon Manager",
+  "namespace": "entrhopi.CornerIconManager",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "name": "entrhopi",
+      "username": "entrhopi.3067"
+    },
+    {
+      "name": "Arki83",
+      "username": "rkey.7019",
+      "url": "https://github.com/Arki83"
+    }
+  ],
+  "description": "Adds a Corner Icons tab to reorder and declutter corner icons, move the bar anywhere with scaled grid snapping, and toggle hidden icons via keybind.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.2"
+  },
+  "url": "https://github.com/entrhopi/Blish-HUD-Cornericon-Manager",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/entrhopi.cornericonmanager_v1.0.0/entrhopi.CornerIconManager-1.0.0.bhm",
+  "hash": "6299D96DCBFCED62D09E5AA2AA80A59800A0F6BB91AF9D8C01ABF4BD4DDD223C"
+}
