@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Quoxdoo's Mount Wheel",
+  "namespace": "fguth.mountselector",
+  "version": "1.5.1",
+  "contributors": [
+    {
+      "name": "Quoxdoo"
+    }
+  ],
+  "description": "Hold middle mouse, point and release to ride. Click to dismount. Import your GW2 keys under Shortcuts.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://blishhud.com/modules/?module=fguth.mountselector",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/fguth.mountselector_v1.5.1/fguth.mountselector-1.5.1.bhm",
+  "hash": "75C72B946D17BA42F10F231F953F6C75B79E61B77579ED15521E4673EEFA745F"
+}
