@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Quoxdoo's Next Adventure",
+  "namespace": "fguth.adventureguide",
+  "version": "1.3.11",
+  "contributors": [
+    {
+      "name": "Quoxdoo"
+    }
+  ],
+  "description": "Find world bosses, meta-events, festivals and daily objectives across Tyria. See when to join and which waypoint to use.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://blishhud.com/modules/?module=fguth.adventureguide",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/fguth.adventureguide_v1.3.11/fguth.adventureguide-1.3.11.bhm",
+  "hash": "F500428F187D2893F977044A2D5DF7D2262A17482E412DECAECEAF908B9E1E4D"
+}
