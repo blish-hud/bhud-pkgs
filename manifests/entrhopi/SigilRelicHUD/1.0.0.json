@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "Sigil & Relic HUD",
+  "namespace": "entrhopi.SigilRelicHUD",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "name": "entrhopi",
+      "username": "entrhopi.3067"
+    }
+  ],
+  "description": "Shows the sigils and relic equipped on your active character next to the skill bar, with hover tooltips describing their effects.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.2"
+  },
+  "url": "https://github.com/entrhopi/Blish-HUD-SigilRelicHUD",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/entrhopi.sigilrelichud_v1.0.0/entrhopi.SigilRelicHUD-1.0.0.bhm",
+  "hash": "B979750C3CF48D8D4A487467B01D260274CAC379384E07792B033A702E029DF5"
+}
