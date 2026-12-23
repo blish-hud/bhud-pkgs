@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Quoxdoo's Mount Wheel",
+  "namespace": "fguth.mountselector",
+  "version": "1.6.0",
+  "contributors": [
+    {
+      "name": "Quoxdoo"
+    }
+  ],
+  "description": "Hold a key or mouse button, aim and release to ride. Tap to dismount or hold to switch. Set your keys under Shortcuts.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://blishhud.com/modules/?module=fguth.mountselector",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/fguth.mountselector_v1.6.0/fguth.mountselector-1.6.0.bhm",
+  "hash": "5DD7A7780445D770B57F1B77F44BDB9966A9F11016699E4BC1B2FAE0CF4B4B7C"
+}
