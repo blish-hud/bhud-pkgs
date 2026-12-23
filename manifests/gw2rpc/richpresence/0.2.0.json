@@ -1,0 +1,22 @@
+{
+  "manifest_version": "1",
+  "name": "GW2RPC - Discord Rich Presence",
+  "namespace": "gw2rpc.richpresence",
+  "version": "0.2.0",
+  "contributors": [
+    {
+      "name": "Maselkov",
+      "url": "https://github.com/Maselkov"
+    },
+    {
+      "name": "N1tR0"
+    }
+  ],
+  "description": "Shows your character, map, closest point of interest and current raid or fractal boss on Discord. Can announce on Discord when you tag up.",
+  "dependencies": {
+    "bh.blishhud": ">=1.2.0"
+  },
+  "url": "https://gw2rpc.info",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/gw2rpc.richpresence_v0.2.0/gw2rpc.richpresence-0.2.0.bhm",
+  "hash": "F46B7839A4FF39A8DF742C6E65BFF421DD81D1B5155D9B240F2749B42AA6C5A6"
+}
