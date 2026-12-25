@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Magitech Browser",
+  "namespace": "entrhopi.browser",
+  "version": "1.2.0",
+  "contributors": [
+    {
+      "name": "entrhopi"
+    }
+  ],
+  "description": "Magitech Browser lets you browse the web without leaving Guild Wars 2. Renders a headless Edge/Chrome session (via PuppeteerSharp) directly inside a Blish HUD window.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.2"
+  },
+  "url": "https://github.com/entrhopi/Blish-HUD-Browser",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/entrhopi.browser_v1.2.0/entrhopi.browser-1.2.0.bhm",
+  "hash": "D97797FEA6E95EB34E8CEAACFAFF0C5C3464C3E80B195DB2FD2D02241C4DFE72"
+}
