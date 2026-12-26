@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Inventory Cleanup",
+  "namespace": "bytex.inventorycleanup",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "name": "Bytex"
+    }
+  ],
+  "description": "Tells you what to do with every item in your bags, bank and material storage: deposit, stack, use, sell, salvage, refine or keep. See it in its own window, or as colours on your inventory in game, and search for any item on your account.",
+  "dependencies": {
+    "bh.blishhud": "^1.3.0"
+  },
+  "url": "https://github.com/bytex222/BlishHud-Modules",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/bytex.inventorycleanup_v1.0.0/bytex.inventorycleanup-1.0.0.bhm",
+  "hash": "F51B553A9747A198CEFD1A05B3DCFB1D8E33F5A7047255563631F46229707672"
+}
