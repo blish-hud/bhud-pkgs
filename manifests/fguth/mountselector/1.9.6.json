@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Quoxdoo's Mount Wheel",
+  "namespace": "fguth.mountselector",
+  "version": "1.9.6",
+  "contributors": [
+    {
+      "name": "Quoxdoo"
+    }
+  ],
+  "description": "Hold to open the wheel. Release over a mount or mastery to use it. Already riding? Press to dismount or keep holding to switch.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://blishhud.com/modules/?module=fguth.mountselector",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/fguth.mountselector_v1.9.6/fguth.mountselector-1.9.6.bhm",
+  "hash": "303B0C8E7BC249FF1D29E43BB58A4589EFE9108C2CB540BCE24986791C3E3B51"
+}
