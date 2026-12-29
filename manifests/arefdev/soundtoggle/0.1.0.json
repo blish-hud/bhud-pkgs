@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Sound Toggle",
+  "namespace": "arefdev.soundtoggle",
+  "version": "0.1.0",
+  "contributors": [
+    {
+      "name": "arefdev"
+    }
+  ],
+  "description": "Toggles Guild Wars 2's Windows audio session on/off with a keyboard shortcut (default Ctrl+S), without muting Blish HUD, other applications, or the Windows master volume.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.2"
+  },
+  "url": "",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/arefdev.soundtoggle_v0.1.0/arefdev.soundtoggle-0.1.0.bhm",
+  "hash": "33E685005B1F4327D130630D6C79FB3CD7FA61CCE3D2BA5C5BB2EBBB839DE1F4"
+}
