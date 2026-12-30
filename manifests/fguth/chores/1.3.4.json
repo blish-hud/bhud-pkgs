@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Quoxdoo's Chores",
+  "namespace": "fguth.chores",
+  "version": "1.3.4",
+  "contributors": [
+    {
+      "name": "Quoxdoo"
+    }
+  ],
+  "description": "Track daily crafts, purchases, events and Wizard's Vault rewards. Get a personal checklist that learns your routine and keeps your own reminders.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://blishhud.com/modules/?module=fguth.chores",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/fguth.chores_v1.3.4/fguth.chores-1.3.4.bhm",
+  "hash": "AB22316AE0A0F1F12B49F9AFF99850904D5436FCB251EC5EC21A18AFE33DB191"
+}
