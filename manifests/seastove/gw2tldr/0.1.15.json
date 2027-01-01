@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1",
+  "name": "GW2 TLDR",
+  "namespace": "seastove.gw2tldr",
+  "version": "0.1.15",
+  "contributors": [
+    {
+      "name": "SeaStove",
+      "url": "https://github.com/SeaStove"
+    }
+  ],
+  "description": "Quick, customizable encounter guides for raids, fractals, dungeons, and meta events. Browse guides at https://gw2tldr.com. Share guide corrections, ideas, or bug reports using Provide feedback in the module menu.",
+  "dependencies": {
+    "bh.blishhud": ">=1.2.0"
+  },
+  "url": "https://gw2tldr.com",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/seastove.gw2tldr_v0.1.15/seastove.gw2tldr-0.1.15.bhm",
+  "hash": "1BEE5ECC6938679D3C24624BAFC69937DEBE7E4F638A98DC381E22D1F5D99357"
+}
